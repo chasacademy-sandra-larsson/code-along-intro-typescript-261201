@@ -19,5 +19,3 @@ const formatPrice = (price: number) => `${price.toFixed(2)} kr`;
 // console.log(formatPrice('39'));
 
 console.log('1.', product.name, formatPrice(product.price));
-
-export {};

@@ -18,5 +18,3 @@ const prices = [39, 49, 29];
 // TODO: skriv const logPrice = (price: number): void => { console.log(price); }
 
 console.log('3.', prices);
-
-export {};

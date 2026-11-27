@@ -21,5 +21,3 @@ const coffee = { id: 'kaffe', name: 'Kaffe', price: 39 };
 //       Anropa den med ett objekt som har en egenskap för mycket. Vad händer?
 
 console.log('4.', coffee);
-
-export {};

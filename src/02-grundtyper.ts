@@ -20,5 +20,3 @@ guests = guests + 1;
 //       Ändra till let note: string | null = null.
 
 console.log('2.', cafe, guests);
-
-export {};

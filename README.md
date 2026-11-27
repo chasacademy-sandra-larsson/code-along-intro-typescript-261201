@@ -30,7 +30,7 @@ npm install -D typescript@~6.0.3
 npm install -D eslint @eslint/js typescript-eslint
 ```
 
-Vite installerar TypeScript 7, men typescript-eslint stöder än så länge bara TypeScript upp till 6.0. Utan den tredje raden får du felet `ERESOLVE could not resolve` när du installerar ESLint. Använd inte `--force`.
+Vite installerar TypeScript 7, men typescript-eslint stöder än så länge bara TypeScript upp till 6.0. Utan den tredje raden stoppar npm med `ERESOLVE could not resolve` när du installerar ESLint. Felmeddelandet föreslår `--force`, men gör inte det: då installeras ett ESLint-paket som inte fungerar med din TypeScript-version.
 
 ## Del 1: Varför TypeScript?
 
